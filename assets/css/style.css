@@ -3,7 +3,7 @@
    ============================================================ */
 :root {
   --bg: #FDF6EF; --paper: #FFFDF9; --soft: #FAE5D8;
-  --ink: #38231A; --ink-soft: color-mix(in srgb, #38231A 72%, #fff); --muted: color-mix(in srgb, #38231A 52%, #fff);
+  --ink: #38231A; --ink-soft: color-mix(in srgb, #38231A 72%, #fff); --muted: color-mix(in srgb, #38231A 70%, #fff);
   --brand: #C25A3A; --brand-2: #E08765; --deep: #8A3A21; --accent: #E2A548;
   --line: color-mix(in srgb, #38231A 11%, transparent); --line-strong: color-mix(in srgb, #38231A 20%, transparent);
   --shadow-sm: 0 10px 24px -18px rgba(40, 22, 10, .42);
